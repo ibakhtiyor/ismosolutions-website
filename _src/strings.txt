@@ -59,7 +59,7 @@ A fast, private VPN for Android. One tap and you're protected: no account, no si
 [home.iphone_soon]
 iPhone: coming soon
 [home.krot_visit]
-Visit krotvpn.org&nbsp;&rarr;
+Visit the Krot VPN site&nbsp;&rarr;
 [home.more]
 More in the works. We'll share them here when they're ready.
 [home.build_kicker]
