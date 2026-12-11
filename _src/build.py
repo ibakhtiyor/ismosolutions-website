@@ -30,7 +30,7 @@ EMAIL = "hello@ismosolutions.com"
 # The Organization object. krotvpn.org carries the identical object (same @id).
 ORG = {"@type": "Organization", "@id": SITE + "/#organization", "name": "Ismo Solutions",
        "url": SITE + "/", "logo": SITE + "/logo-512.png", "email": EMAIL,
-       "sameAs": ["https://krotvpn.org/", SITE + "/"]}
+       "sameAs": ["https://krotvpn.org/", SITE + "/", "https://www.linkedin.com/company/ismo-solutions/", "https://www.linkedin.com/showcase/krotvpn/"]}
 
 # id, path, template, flags
 PAGES = [

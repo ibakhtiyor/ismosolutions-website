@@ -21,7 +21,7 @@ FORM_ACTION = "https://api.web3forms.com/submit"
 OK_EXTERNAL = ("https://krotvpn.org/", "https://play.google.com/store/apps/details?id=app.krot.vpn")
 ORG = {"@type": "Organization", "@id": "https://ismosolutions.com/#organization", "name": "Ismo Solutions",
        "url": "https://ismosolutions.com/", "logo": "https://ismosolutions.com/logo-512.png",
-       "email": "hello@ismosolutions.com", "sameAs": ["https://krotvpn.org/", "https://ismosolutions.com/"]}
+       "email": "hello@ismosolutions.com", "sameAs": ["https://krotvpn.org/", "https://ismosolutions.com/", "https://www.linkedin.com/company/ismo-solutions/", "https://www.linkedin.com/showcase/krotvpn/"]}
 problems = []
 
 
